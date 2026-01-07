@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Krishna Closet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 gradient-bg shadow-lg backdrop-blur-sm bg-opacity-95">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-3 group">
+                    <img 
+                        src="Images/Logo.jpeg?w=100&h=100&fit=crop" 
+                        alt="Divine Krishna Logo" 
+                        class="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border-2 border-yellow-400 shadow-lg group-hover:border-yellow-300 transition-all duration-300"
+                        onerror="this.onerror=null; this.src=''; this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                    >
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center hidden">
+                        <i class="fas fa-om text-3xl text-indigo-900"></i>
+                    </div>
+                    <span class="logo text-2xl md:text-3xl font-bold gold-gradient group-hover:opacity-90 transition-opacity">Little Krishna Closet</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="videos.html" class="nav-link">Videos</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-indigo-900 py-4">
+            <a href="index.html" class="block px-6 py-2 hover:bg-indigo-800 text-yellow-400">Home</a>
+            <a href="about.html" class="block px-6 py-2 hover:bg-indigo-800">About</a>
+            <a href="products.html" class="block px-6 py-2 hover:bg-indigo-800">Products</a>
+            <a href="videos.html" class="block px-6 py-2 hover:bg-indigo-800">Videos</a>
+            <a href="contact.html" class="block px-6 py-2 hover:bg-indigo-800">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen gradient-bg peacock-pattern relative overflow-hidden flex items-center">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 left-10 w-32 h-32 opacity-20 mandala-spinner">
+            <svg viewBox="0 0 100 100" fill="currentColor" class="text-yellow-400">
+                <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="50" cy="50" r="35" stroke="currentColor" stroke-width="1" fill="none"/>
+                <circle cx="50" cy="50" r="25" stroke="currentColor" stroke-width="1" fill="none"/>
+            </svg>
+        </div>
+        <div class="absolute bottom-20 right-10 w-40 h-40 opacity-20 mandala-spinner" style="animation-direction: reverse;">
+            <svg viewBox="0 0 100 100" fill="currentColor" class="text-yellow-400">
+                <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="50" cy="50" r="35" stroke="currentColor" stroke-width="1" fill="none"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <p class="text-yellow-400 text-lg mb-4 tracking-widest">॥ श्री कृष्णाय नमः ॥</p>
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                        <span class="gold-gradient">Divine Handmade</span><br>
+                        <span class="text-white">Sacred Creations</span>
+                    </h1>
+                    <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                        Experience the divine grace of Lord Krishna through our exquisite handcrafted products. 
+                        Each piece is made with devotion, love, and spiritual intention.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="products.html" class="btn-primary">
+                            <i class="fas fa-shopping-bag"></i> Explore Products
+                        </a>
+                        <a href="about.html" class="btn-secondary">
+                            <i class="fas fa-play"></i> Our Story
+                        </a>
+                    </div>
+                </div>
+                <div class="relative flex justify-center">
+                    <div class="hero-circle-outer divine-glow floating">
+                        <div class="hero-circle-inner">
+                            <div class="text-center">
+                                <i class="fas fa-dharmachakra text-8xl text-yellow-400 mb-4"></i>
+                                <p class="text-yellow-400 font-semibold text-xl">Hare Krishna</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Floating Elements -->
+                    <div class="absolute top-0 right-0 w-16 h-16 bg-yellow-400/20 rounded-full floating" style="animation-delay: 0.5s;"></div>
+                    <div class="absolute bottom-10 left-0 w-12 h-12 bg-orange-400/20 rounded-full floating" style="animation-delay: 1s;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 w-full">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#111827"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-title">
+                <p class="subtitle">WHY CHOOSE US</p>
+                <h2 class="gold-gradient">Crafted with Divine Love</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">Made with Devotion</h3>
+                    <p class="text-gray-400">Every product is crafted during sacred hours with mantras and pure intentions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">100% Handmade</h3>
+                    <p class="text-gray-400">No machines, only skilled artisan hands creating divine masterpieces.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">Natural Materials</h3>
+                    <p class="text-gray-400">We use eco-friendly, natural materials blessed with positive energy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-20 bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-title">
+                <p class="subtitle">FEATURED</p>
+                <h2 class="gold-gradient">Popular Products</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="productsGrid">
+                <!-- Products loaded by JS -->
+            </div>
+            <div class="text-center mt-12">
+                <a href="products.html" class="btn-primary">
+                    <i class="fas fa-th-large"></i> View All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 gradient-bg peacock-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-title">
+                <p class="subtitle">TESTIMONIALS</p>
+                <h2 class="text-white">What Devotees Say</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6">"The Krishna idol I received is absolutely divine. You can feel the positive energy radiating from it. Truly blessed!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center text-indigo-900 font-bold">R</div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-yellow-400">Radha Sharma</p>
+                            <p class="text-sm text-gray-400">Mumbai, India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6">"Beautiful handcrafted paintings with amazing attention to detail. The colors are so vibrant and the quality is exceptional."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center text-indigo-900 font-bold">A</div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-yellow-400">Arjun Patel</p>
+                            <p class="text-sm text-gray-400">Gujarat, India</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6">"The puja items are authentic and beautifully crafted. Fast shipping and excellent customer service. Highly recommended!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center text-indigo-900 font-bold">M</div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-yellow-400">Meera Krishnan</p>
+                            <p class="text-sm text-gray-400">Chennai, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold gold-gradient mb-6">Ready to Bring Divine Blessings Home?</h2>
+            <p class="text-gray-400 text-lg mb-8">Explore our collection of handmade sacred products and find the perfect piece for your home or temple.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="products.html" class="btn-primary">
+                    <i class="fas fa-shopping-bag"></i> Shop Now
+                </a>
+                <a href="contact.html" class="btn-secondary">
+                    <i class="fab fa-whatsapp"></i> Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <a href="index.html" class="flex items-center space-x-3 mb-4 group">
+                        <img 
+                            src="Images/Logo.jpeg?w=100&h=100&fit=crop" 
+                            alt="Divine Krishna Logo" 
+                            class="w-10 h-10 rounded-full object-cover border-2 border-yellow-400 group-hover:border-yellow-300 transition-all duration-300"
+                            onerror="this.onerror=null; this.src=''; this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                        >
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center hidden">
+                            <i class="fas fa-om text-lg text-indigo-900"></i>
+                        </div>
+                        <span class="logo text-xl font-bold gold-gradient">Little Krishna Closet</span>
+                    </a>
+                    <p class="text-gray-400 text-sm">Bringing divine blessings to your home through sacred handmade creations.</p>
+                </div>
+                <div>
+                    <h4 class="text-yellow-400 font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="products.html" class="footer-link">Products</a></li>
+                        <li><a href="videos.html" class="footer-link">Videos</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-yellow-400 font-semibold mb-4">Categories</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="products.html" class="footer-link">Idols & Murtis</a></li>
+                        <li><a href="products.html" class="footer-link">Paintings</a></li>
+                        <li><a href="products.html" class="footer-link">Jewelry</a></li>
+                        <li><a href="products.html" class="footer-link">Home Decor</a></li>
+                        <li><a href="products.html" class="footer-link">Puja Items</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-yellow-400 font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-yellow-400/20 pt-8 text-center">
+                <p class="text-gray-400 text-sm">© 2026 Little Krishna Closet. Made with <i class="fas fa-heart text-red-500"></i> and devotion. All rights reserved.</p>
+                <p class="text-yellow-400 mt-2 text-lg">॥ हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे ॥</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919321896648" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // Show only first 8 products on homepage
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('productsGrid');
+            if (grid) {
+                const featuredProducts = products.slice(0, 8);
+                grid.innerHTML = featuredProducts.map((product, index) => `
+                    <div class="product-card fade-in" style="animation-delay: ${index * 0.05}s">
+                        <div class="product-image relative">
+                            <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover">
+                            ${product.badge ? `<span class="absolute top-3 right-3 px-3 py-1 bg-gradient-to-r from-yellow-400 to-orange-500 text-indigo-900 text-xs font-bold rounded-full">${product.badge}</span>` : ''}
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-lg font-semibold text-white mb-2">${product.name}</h3>
+                            <p class="text-gray-400 text-sm mb-4">${product.description}</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-xl font-bold gold-gradient">₹${product.price.toLocaleString()}</span>
+                                <button onclick="enquireProduct(${product.id})" class="btn-whatsapp text-sm">
+                                    <i class="fab fa-whatsapp"></i> Enquire
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        });
+    </script>
+</body>
+</html>

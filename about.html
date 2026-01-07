@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Divine Krishna</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 gradient-bg shadow-lg backdrop-blur-sm bg-opacity-95">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center space-x-3 group">
+                    <img 
+                        src="Images/Logo.jpeg?w=100&h=100&fit=crop" 
+                        alt="Divine Krishna Logo" 
+                        class="w-14 h-14 md:w-16 md:h-16 rounded-full object-cover border-2 border-yellow-400 shadow-lg group-hover:border-yellow-300 transition-all duration-300"
+                        onerror="this.onerror=null; this.src=''; this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                    >
+                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 flex items-center justify-center hidden">
+                        <i class="fas fa-om text-3xl text-indigo-900"></i>
+                    </div>
+                    <span class="logo text-2xl md:text-3xl font-bold gold-gradient">Little Krishna Closet</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link active">About</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="videos.html" class="nav-link">Videos</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+                <button id="mobileMenuBtn" class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-indigo-900 py-4">
+            <a href="index.html" class="block px-6 py-2 hover:bg-indigo-800">Home</a>
+            <a href="about.html" class="block px-6 py-2 hover:bg-indigo-800 text-yellow-400">About</a>
+            <a href="products.html" class="block px-6 py-2 hover:bg-indigo-800">Products</a>
+            <a href="videos.html" class="block px-6 py-2 hover:bg-indigo-800">Videos</a>
+            <a href="contact.html" class="block px-6 py-2 hover:bg-indigo-800">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header gradient-bg peacock-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-yellow-400 tracking-widest mb-2">॥ श्री कृष्णाय नमः ॥</p>
+            <h1 class="gold-gradient">About Little Krishna Closet</h1>
+            <p>Discover our journey of spreading divine blessings through handmade sacred creations</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img 
+                        src="Images/Profile.png?w=600&h=600&fit=crop" 
+                        alt="Our Story" 
+                        class="rounded-2xl shadow-2xl border-4 border-yellow-400/30"
+                    >
+                </div>
+                <div>
+                    <p class="text-yellow-400 tracking-widest mb-2">OUR STORY</p>
+                    <h2 class="text-3xl md:text-4xl font-bold gold-gradient mb-6">A Journey of Devotion</h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Little Krishna Closet was born from a deep devotion to Lord Krishna and a passion for preserving traditional Indian craftsmanship. Our journey began in the sacred land of Vrindavan, where the divine presence of Krishna can be felt in every corner.
+                    </p>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        What started as a small family endeavor has grown into a beloved destination for devotees seeking authentic, handcrafted sacred items. Every piece we create is infused with love, prayers, and the blessings of Krishna.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        Our artisans are not just craftsmen – they are devotees who pour their hearts into every creation, ensuring each piece carries the divine energy of Lord Krishna to your home.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="py-20 bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-title">
+                <p class="subtitle">OUR VALUES</p>
+                <h2 class="gold-gradient">What We Stand For</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">Devotion First</h3>
+                    <p class="text-gray-400">Every product is created during sacred hours with mantras and pure spiritual intentions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">100% Handmade</h3>
+                    <p class="text-gray-400">No machines involved. Only skilled artisan hands creating divine masterpieces with love.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">Natural Materials</h3>
+                    <p class="text-gray-400">We use only eco-friendly, natural materials that are blessed with positive energy.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">Made with Love</h3>
+                    <p class="text-gray-400">Each piece carries the love and blessings of our artisan devotees to your home.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">Quality Assured</h3>
+                    <p class="text-gray-400">We ensure the highest quality in every product, maintaining traditional craftsmanship.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-yellow-400 mb-4">Community Support</h3>
+                    <p class="text-gray-400">Supporting local artisan families and preserving traditional art forms for generations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Mission -->
+    <section class="py-20 gradient-bg peacock-pattern">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-yellow-400 tracking-widest mb-4">OUR MISSION</p>
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-8">Spreading Divine Blessings Worldwide</h2>
+            <p class="text-gray-300 text-lg leading-relaxed mb-8">
+                Our mission is to bring the divine presence of Lord Krishna into every home through our sacred handmade creations. We believe that these blessed items can transform spaces, uplift spirits, and connect devotees with the eternal love of Krishna.
+            </p>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="text-center">
+                    <div class="text-5xl font-bold gold-gradient mb-2">200+</div>
+                    <p class="text-gray-400">Unique Products</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold gold-gradient mb-2">1K+</div>
+                    <p class="text-gray-400">Happy Devotees</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-5xl font-bold gold-gradient mb-2">5+</div>
+                    <p class="text-gray-400">Years of Service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-title">
+                <p class="subtitle">OUR ARTISANS</p>
+                <h2 class="gold-gradient">The Divine Craftsmen</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400/20 to-orange-500/20 flex items-center justify-center border-2 border-yellow-400/30">
+                        <i class="fas fa-user text-4xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white">Master Rajan</h3>
+                    <p class="text-yellow-400 text-sm">Idol Sculptor</p>
+                    <p class="text-gray-400 text-sm mt-2">30+ years of experience in brass idol crafting</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400/20 to-orange-500/20 flex items-center justify-center border-2 border-yellow-400/30">
+                        <i class="fas fa-user text-4xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white">Lakshmi Devi</h3>
+                    <p class="text-yellow-400 text-sm">Painting Artist</p>
+                    <p class="text-gray-400 text-sm mt-2">Traditional Pichwai & Madhubani expert</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400/20 to-orange-500/20 flex items-center justify-center border-2 border-yellow-400/30">
+                        <i class="fas fa-user text-4xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white">Gopal Das</h3>
+                    <p class="text-yellow-400 text-sm">Jewelry Maker</p>
+                    <p class="text-gray-400 text-sm mt-2">Specialist in traditional temple jewelry</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-32 h-32 mx-auto mb-4 rounded-full bg-gradient-to-r from-yellow-400/20 to-orange-500/20 flex items-center justify-center border-2 border-yellow-400/30">
+                        <i class="fas fa-user text-4xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white">Radha Kumari</h3>
+                    <p class="text-yellow-400 text-sm">Decor Artisan</p>
+                    <p class="text-gray-400 text-sm mt-2">Expert in wooden carvings & decor items</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold gold-gradient mb-6">Experience the Divine Difference</h2>
+            <p class="text-gray-400 text-lg mb-8">Explore our collection of handmade sacred products and bring the blessings of Lord Krishna into your home.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="products.html" class="btn-primary">
+                    <i class="fas fa-shopping-bag"></i> Explore Products
+                </a>
+                <a href="contact.html" class="btn-secondary">
+                    <i class="fab fa-whatsapp"></i> Get in Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <a href="index.html" class="flex items-center space-x-3 mb-4 group">
+                        <img 
+                            src="Images/Logo.jpeg?w=100&h=100&fit=crop" 
+                            alt="Divine Krishna Logo" 
+                            class="w-10 h-10 rounded-full object-cover border-2 border-yellow-400"
+                        >
+                        <span class="logo text-xl font-bold gold-gradient">Little Krishna Closet</span>
+                    </a>
+                    <p class="text-gray-400 text-sm">Bringing divine blessings to your home through sacred handmade creations.</p>
+                </div>
+                <div>
+                    <h4 class="text-yellow-400 font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="products.html" class="footer-link">Products</a></li>
+                        <li><a href="videos.html" class="footer-link">Videos</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-yellow-400 font-semibold mb-4">Categories</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="products.html" class="footer-link">Idols & Murtis</a></li>
+                        <li><a href="products.html" class="footer-link">Paintings</a></li>
+                        <li><a href="products.html" class="footer-link">Jewelry</a></li>
+                        <li><a href="products.html" class="footer-link">Home Decor</a></li>
+                        <li><a href="products.html" class="footer-link">Puja Items</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-yellow-400 font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-yellow-400/20 pt-8 text-center">
+                <p class="text-gray-400 text-sm">© 2026 Little Krishna Closet. Made with <i class="fas fa-heart text-red-500"></i> and devotion.</p>
+                <p class="text-yellow-400 mt-2 text-lg">॥ हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे ॥</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919321896648" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
